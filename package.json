@@ -1,0 +1,24 @@
+{
+  "name": "@andrii-k6a/obsidian-kit",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Pi extension + skill for managing Obsidian vaults via Obsidian CLI",
+  "keywords": ["pi-package", "pi", "obsidian", "cli"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrii-k6a/obsidian-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/andrii-k6a/obsidian-kit/issues"
+  },
+  "homepage": "https://github.com/andrii-k6a/obsidian-kit#readme",
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
